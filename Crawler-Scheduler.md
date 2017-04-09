@@ -1,0 +1,1 @@
+Crawler scheduler will be implemented by means of Azure facilities.
