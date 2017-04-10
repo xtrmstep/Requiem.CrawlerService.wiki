@@ -20,7 +20,7 @@ The service is intended only for downloading web pages for later processing. The
 URL is added with information WHEN it should be processed and the queue is sorted according to that information.
 # Domain Model
 This is domain model of the Crawler.
-![domain model](https://dl.dropboxusercontent.com/u/66359984/github-wiki/requiem/crawler-domainmodel.png)
+![domain model](http://binary-notes.ru/github/requiem/crawler-domainmodel.png)
 
 Blue color blocks represent information which is used and produced by the Crawler. URL item and domain are parts of the URL Frontier. Crawler Data Blocks are produced from a parsed URL using rules for its URL domain. Rules can be specified for each domain separately. Lately the crawled data blocks will be used for analysis to find photos and videos.
 
